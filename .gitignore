@@ -1,0 +1,7 @@
+localdata/
+input_videos/
+__pycache__/
+metadata/
+temp/
+output_images/
+report/
